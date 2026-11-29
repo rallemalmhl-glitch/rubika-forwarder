@@ -1,16 +1,15 @@
 {
   "last_id": {
     "futtrue": 9038,
-    "Footballigool": 15818,
+    "Footballigool": 15827,
     "bisbado": 24,
     "ArabicMatch360": 8677,
     "LaLiga360": 837,
-    "TasnimSport": 128045,
-    "Sportfars": 330109,
-    "varzesh3": 308070
+    "TasnimSport": 128049,
+    "Sportfars": 330113,
+    "varzesh3": 308074
   },
   "fingerprints": {
-    "summary|قطر|کرهجنوبی|0-1": 1795050442.2852533,
     "goal|ایران|لیل|sc9-2": 1795077860.515101,
     "goal|ملوان|گلگهر|min19": 1795110207.940616,
     "goal|ملوان|گلگهر|min70": 1795110221.417247,
@@ -85,7 +84,6 @@
     "summary|ناتینگهامفارست|چلسی|2-3": 1795910411.4773002
   },
   "sent_ids": {
-    "ArabicMatch360:8565": 1795050442.2852566,
     "Sportfars:329303": 1795077860.5151026,
     "Sportfars:329329": 1795110207.9406178,
     "Sportfars:329343": 1795110221.4172482,
