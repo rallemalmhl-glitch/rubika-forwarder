@@ -1,16 +1,15 @@
 {
   "last_id": {
     "futtrue": 9108,
-    "Footballigool": 17364,
+    "Footballigool": 17385,
     "bisbado": 24,
-    "ArabicMatch360": 9015,
+    "ArabicMatch360": 9016,
     "LaLiga360": 968,
-    "TasnimSport": 130433,
-    "Sportfars": 332135,
-    "varzesh3": 310240
+    "TasnimSport": 130452,
+    "Sportfars": 332157,
+    "varzesh3": 310258
   },
   "fingerprints": {
-    "summary|ساندرلند|ناتینگهامفارست|2-2": 1797499745.482695,
     "summary|بایرلورکوزن|وردربرمن|0-3": 1797523446.2056282,
     "summary|میلان|ناپولی|1-1": 1797523606.3060594,
     "summary|آتالانتا|جنوا|0-3": 1797523773.5527427,
@@ -93,7 +92,6 @@
     "summary|برایتون|فولام|0-4": 1798357689.055517
   },
   "sent_ids": {
-    "ArabicMatch360:8911": 1797499745.4827008,
     "ArabicMatch360:8913": 1797523446.2056308,
     "ArabicMatch360:8918": 1797523606.3060608,
     "ArabicMatch360:8920": 1797523773.552744,
