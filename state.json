@@ -1,16 +1,15 @@
 {
   "last_id": {
     "futtrue": 9110,
-    "Footballigool": 17511,
+    "Footballigool": 17516,
     "bisbado": 24,
     "ArabicMatch360": 9023,
     "LaLiga360": 968,
-    "TasnimSport": 130703,
-    "Sportfars": 332363,
-    "varzesh3": 310444
+    "TasnimSport": 130719,
+    "Sportfars": 332376,
+    "varzesh3": 310460
   },
   "fingerprints": {
-    "summary|تولوز|نیس|1-3": 1797718204.9914272,
     "summary|بایرنمونیخ|وردربرمن|0-2": 1797728416.6004663,
     "summary|آینتراختفرانکفورت|بایرلورکوزن|1-4": 1797728653.9757614,
     "summary|اینتر|لچه|1-5": 1797746275.9663632,
@@ -73,7 +72,6 @@
     "goal|استقلال|خیبر|min89": 1798571702.6146731
   },
   "sent_ids": {
-    "ArabicMatch360:8942": 1797718204.9914315,
     "ArabicMatch360:8944": 1797728416.6004705,
     "ArabicMatch360:8947": 1797728653.9757628,
     "ArabicMatch360:8949": 1797746275.966369,
